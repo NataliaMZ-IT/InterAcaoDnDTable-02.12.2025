@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DnD.Models/DnD.Models.csproj" />
+  <Project Path="DnDPlayerAPI/DnDPlayerAPI.csproj" />
+</Solution>
